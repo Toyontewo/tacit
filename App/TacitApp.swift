@@ -70,6 +70,14 @@ private struct MenuBarLabel: View {
                 if UserDefaults.standard.string(forKey: "debugSidebar") != nil { openWindow(id: WindowID.main) }
                 // `-debugOpenWindow precall` opens that window at launch.
                 if let id = UserDefaults.standard.string(forKey: "debugOpenWindow") { openWindow(id: id) }
+                // `-debugStartCall YES` starts a real call at launch (pair with `-debugDropSTT 15`).
+                if UserDefaults.standard.bool(forKey: "debugStartCall") {
+                    Task {
+                        try? await Task.sleep(for: .seconds(2))
+                        await model.startCall()
+                        openWindow(id: WindowID.transcript)
+                    }
+                }
                 #endif
             }
     }
