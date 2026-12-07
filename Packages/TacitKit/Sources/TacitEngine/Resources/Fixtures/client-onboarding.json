@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "title": "Sample: onboarding kickoff for a recruitment agency",
+  "createdAt": "2026-12-06T09:00:00Z",
+  "utterances": [
+    {
+      "speaker": "me",
+      "text": "Thanks for joining everyone. Today I want to lock down goals, access, who's who, and the timeline.",
+      "startMs": 1800,
+      "endMs": 8496
+    },
+    {
+      "speaker": "them",
+      "text": "Great. Basically we want the onboarding of new candidates to feel smoother, it's a bit of a mess right now.",
+      "startMs": 9196,
+      "endMs": 17003
+    },
+    {
+      "speaker": "me",
+      "text": "Understood. Who will be my day-to-day contact on your side?",
+      "startMs": 17703,
+      "endMs": 21806
+    },
+    {
+      "speaker": "them",
+      "text": "That'll be me mostly, and James signs off on anything that costs money.",
+      "startMs": 22506,
+      "endMs": 27720
+    },
+    {
+      "speaker": "them",
+      "text": "For access you'll need our Bullhorn account and the shared Google Drive. I think Priya manages the Bullhorn admin, I'll find out.",
+      "startMs": 28020,
+      "endMs": 36568
+    },
+    {
+      "speaker": "them",
+      "text": "Oh and while you're at it, could you also set up automated reference checks? That would be amazing.",
+      "startMs": 36868,
+      "endMs": 43934
+    },
+    {
+      "speaker": "them",
+      "text": "We really need the first version live by next Friday because we have a big hiring push starting.",
+      "startMs": 44234,
+      "endMs": 51300
+    },
+    {
+      "speaker": "me",
+      "text": "Okay, let me note that. How do you prefer to communicate during the project?",
+      "startMs": 52000,
+      "endMs": 57585
+    },
+    {
+      "speaker": "them",
+      "text": "Slack is easiest for us. A quick weekly call on Mondays would work too.",
+      "startMs": 58285,
+      "endMs": 63870
+    },
+    {
+      "speaker": "them",
+      "text": "I think that covers it really, anything else from your side?",
+      "startMs": 64170,
+      "endMs": 68644
+    }
+  ]
+}

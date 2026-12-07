@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T12:38:15.689145+00:00",
+  "title": "Design System: Tacit",
+  "extensions": {
+    "colorMeta": {
+      "marker-blue": {
+        "role": "primary",
+        "displayName": "Marker Blue",
+        "tonalRamp": [
+          "#0A2A63",
+          "#0F3D8F",
+          "#1550BF",
+          "#1D6CF2",
+          "#4A8AF5",
+          "#7AA9F8",
+          "#AFCBFB",
+          "#E3EDFE"
+        ]
+      },
+      "marker-blue-dark": {
+        "role": "primary",
+        "displayName": "Marker Blue (dark text)",
+        "tonalRamp": [
+          "#0A2A63",
+          "#0F3D8F",
+          "#1550BF",
+          "#1D6CF2",
+          "#4A8AF5",
+          "#7AA9F8",
+          "#AFCBFB",
+          "#E3EDFE"
+        ]
+      },
+      "cue-amber": {
+        "role": "secondary",
+        "displayName": "Cue Amber",
+        "tonalRamp": [
+          "#4A2C00",
+          "#6E4300",
+          "#9A5B00",
+          "#D28A1A",
+          "#FFB547",
+          "#FFC873",
+          "#FFDCA6",
+          "#FFF1DB"
+        ]
+      },
+      "amber-ink-light": {
+        "role": "secondary",
+        "displayName": "Amber Ink",
+        "tonalRamp": [
+          "#4A2C00",
+          "#6E4300",
+          "#9A5B00",
+          "#D28A1A",
+          "#FFB547",
+          "#FFC873",
+          "#FFDCA6",
+          "#FFF1DB"
+        ]
+      },
+      "amber-ink-dark": {
+        "role": "secondary",
+        "displayName": "Amber Ink (dark)",
+        "tonalRamp": [
+          "#4A2C00",
+          "#6E4300",
+          "#9A5B00",
+          "#D28A1A",
+          "#FFB547",
+          "#FFC873",
+          "#FFDCA6",
+          "#FFF1DB"
+        ]
+      },
+      "studio": {
+        "role": "neutral",
+        "displayName": "Studio",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "studio-raised": {
+        "role": "neutral",
+        "displayName": "Studio Raised",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "ground-light": {
+        "role": "neutral",
+        "displayName": "Cool Ground",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Cool Ground (dark)",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "card-light": {
+        "role": "neutral",
+        "displayName": "Card Stock",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "card-dark": {
+        "role": "neutral",
+        "displayName": "Card Stock (dark)",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "field-light": {
+        "role": "neutral",
+        "displayName": "Sunken Field",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "field-dark": {
+        "role": "neutral",
+        "displayName": "Sunken Field (dark)",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "ink-light": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark)",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "ink-secondary-light": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "ink-secondary-dark": {
+        "role": "neutral",
+        "displayName": "Ink Secondary (dark)",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "ink-tertiary-light": {
+        "role": "neutral",
+        "displayName": "Ink Tertiary",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "ink-tertiary-dark": {
+        "role": "neutral",
+        "displayName": "Ink Tertiary (dark)",
+        "tonalRamp": [
+          "#0E1016",
+          "#16191F",
+          "#1F232B",
+          "#4A5163",
+          "#626979",
+          "#A7AEBE",
+          "#E9ECF2",
+          "#F3F5F9"
+        ]
+      },
+      "danger-light": {
+        "role": "status",
+        "displayName": "Danger",
+        "tonalRamp": []
+      },
+      "danger-dark": {
+        "role": "status",
+        "displayName": "Danger (dark)",
+        "tonalRamp": []
+      },
+      "danger-fill": {
+        "role": "status",
+        "displayName": "Danger Fill",
+        "tonalRamp": []
+      },
+      "done-light": {
+        "role": "status",
+        "displayName": "Done",
+        "tonalRamp": []
+      },
+      "done-dark": {
+        "role": "status",
+        "displayName": "Done (dark)",
+        "tonalRamp": []
+      }
+    },
+    "typographyMeta": {
+      "cue": {
+        "displayName": "Cue",
+        "purpose": "The one line on a screen: call outcome, call-type name, page hero."
+      },
+      "cue-overlay": {
+        "displayName": "Cue (overlay)",
+        "purpose": "Advice suggestion during a call."
+      },
+      "page-title": {
+        "displayName": "Page Title",
+        "purpose": "List-column headers."
+      },
+      "row-title": {
+        "displayName": "Row Title",
+        "purpose": "List rows."
+      },
+      "section-title": {
+        "displayName": "Section Title",
+        "purpose": "Headings in or above cards."
+      },
+      "reading": {
+        "displayName": "Reading",
+        "purpose": "Notes and transcript."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Controls, settings rows, chat."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Dates, counts, footers."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Small badges."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-lift",
+        "value": "0 4px 10px rgba(0,0,0,0.07), 0 1px 1px rgba(0,0,0,0.04)",
+        "purpose": "Cue cards and the selected list row."
+      },
+      {
+        "name": "group-lift",
+        "value": "0 2px 6px rgba(0,0,0,0.05)",
+        "purpose": "Grouped and settings cards."
+      },
+      {
+        "name": "overlay-float",
+        "value": "0 6px 14px rgba(0,0,0,0.28), 0 1px 2px rgba(0,0,0,0.08)",
+        "purpose": "Overlay panels over other apps (0.16 on card-stock panels)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "cue-card-enter",
+        "value": "220ms ease-out, translateY(14px) + fade",
+        "purpose": "New advice card slides up into its slot; crossfade only under Reduce Motion."
+      },
+      {
+        "name": "cue-light-breathe",
+        "value": "1.2s ease-in-out, opacity 1 to 0.45",
+        "purpose": "Live amber dot; steady under Reduce Motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "main-window-min",
+        "value": "900px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action on a screen.",
+      "html": "<button class=\"ds-btn-primary\">Start Call</button>",
+      "css": ".ds-btn-primary{font-family:-apple-system,'SF Pro Text',system-ui;font-size:13px;font-weight:600;color:#fff;background:#1D6CF2;border:none;border-radius:9px;height:32px;padding:0 16px;cursor:pointer;transition:opacity .15s}.ds-btn-primary:hover{opacity:.92}.ds-btn-primary:active{opacity:.82}.ds-btn-primary:focus-visible{outline:2px solid #5B9BFF;outline-offset:2px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quiet action on a card: Copy, Test, Clear.",
+      "html": "<button class=\"ds-btn-secondary\">Copy</button>",
+      "css": ".ds-btn-secondary{font-family:-apple-system,'SF Pro Text',system-ui;font-size:12.5px;font-weight:500;color:#0E1016;background:rgba(14,16,22,.05);border:none;border-radius:8px;height:28px;padding:0 12px;cursor:pointer}.ds-btn-secondary:hover{background:rgba(14,16,22,.08)}.ds-btn-secondary:active{background:rgba(14,16,22,.12)}.ds-btn-secondary:focus-visible{outline:2px solid #1D6CF2;outline-offset:2px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "text-field",
+      "description": "Sunken field on a card with a marker-blue focus ring.",
+      "html": "<input class=\"ds-field\" placeholder=\"Name\">",
+      "css": ".ds-field{font-family:-apple-system,'SF Pro Text',system-ui;font-size:13px;color:#0E1016;background:#F3F5F9;border:.5px solid rgba(14,16,22,.09);border-radius:8px;height:30px;padding:0 10px;width:220px;outline:none}.ds-field:focus,.ds-field:focus-visible{border:1.5px solid rgba(29,108,242,.7)}"
+    },
+    {
+      "name": "Tag Chip",
+      "kind": "chip",
+      "refersTo": "tag-chip",
+      "description": "Small capsule label: Simulated, Optional.",
+      "html": "<span class=\"ds-chip\">Simulated</span>",
+      "css": ".ds-chip{font-family:-apple-system,'SF Pro Text',system-ui;font-size:10.5px;font-weight:600;color:#4A5163;background:rgba(74,81,99,.12);border-radius:999px;padding:2px 7px;display:inline-block}"
+    },
+    {
+      "name": "Studio Sidebar",
+      "kind": "nav",
+      "refersTo": "sidebar-row-selected",
+      "description": "Dark shell navigation; selected row raised with an amber icon.",
+      "html": "<nav class=\"ds-side\"><a class=\"ds-side-row on\"><i class=\"ds-dot\"></i>Calls<b>3</b></a><a class=\"ds-side-row\"><i></i>Call Types</a><a class=\"ds-side-row\"><i></i>Knowledge<b>4</b></a></nav>",
+      "css": ".ds-side{background:#0E1016;width:212px;padding:12px 8px;display:flex;flex-direction:column;gap:2px}.ds-side-row{font-family:-apple-system,'SF Pro Text',system-ui;display:flex;align-items:center;gap:10px;height:32px;padding:0 10px;border-radius:8px;font-size:13px;font-weight:500;color:rgba(255,255,255,.58);cursor:pointer}.ds-side-row i{width:14px;height:14px;border-radius:4px;background:rgba(255,255,255,.58)}.ds-side-row b{margin-left:auto;font-size:11px;font-weight:600}.ds-side-row:hover{background:rgba(255,255,255,.05)}.ds-side-row.on{background:#1F2330;color:rgba(255,255,255,.92);font-weight:600}.ds-side-row.on i{background:#FFB547}"
+    },
+    {
+      "name": "Cue Card",
+      "kind": "card",
+      "refersTo": "cue-card",
+      "description": "The call's outcome line on card stock, with meta and the amber Next row.",
+      "html": "<div class=\"ds-cue\"><h2>Agreed a <em>scoping call</em> for Thursday</h2><p class=\"ds-meta\">Dana Reyes \u00b7 Acme \u00b7 Sales / discovery \u00b7 12 Dec \u00b7 24 min</p><p class=\"ds-next\"><i></i><b>Next</b> Send proposal outline \u00b7 Wed</p></div>",
+      "css": ".ds-cue{background:#fff;border:.5px solid rgba(14,16,22,.09);border-radius:14px;padding:20px;box-shadow:0 4px 10px rgba(0,0,0,.07),0 1px 1px rgba(0,0,0,.04);max-width:560px}.ds-cue h2{font-family:ui-rounded,'SF Pro Rounded',-apple-system,system-ui;font-size:26px;font-weight:800;line-height:1.16;color:#0E1016;margin:0 0 8px}.ds-cue em{font-style:normal;color:#1D6CF2}.ds-meta{font-family:-apple-system,'SF Pro Text',system-ui;font-size:11.5px;color:#626979;margin:0 0 12px}.ds-next{font-family:-apple-system,'SF Pro Text',system-ui;font-size:13px;color:#0E1016;margin:0;display:flex;align-items:center;gap:8px}.ds-next i{width:8px;height:8px;border-radius:50%;background:#FFB547}.ds-next b{color:#9A5B00;font-weight:600}"
+    },
+    {
+      "name": "Overlay Pill and Advice Card",
+      "kind": "custom",
+      "refersTo": "cue-card",
+      "description": "Studio pill with the live cue light above a white advice card.",
+      "html": "<div class=\"ds-ov\"><div class=\"ds-pill\"><i></i>04:12<span>Assist</span></div><div class=\"ds-adv\">Ask what <em>happens if</em> they do nothing this quarter.</div></div>",
+      "css": ".ds-ov{display:flex;flex-direction:column;gap:10px;width:360px}.ds-pill{font-family:ui-rounded,'SF Pro Rounded',-apple-system,system-ui;display:flex;align-items:center;gap:10px;background:#0E1016;color:rgba(255,255,255,.92);border-radius:999px;padding:8px 14px;font-size:12px;font-weight:700;box-shadow:0 6px 14px rgba(0,0,0,.28)}.ds-pill i{width:7px;height:7px;border-radius:50%;background:#FFB547;animation:ds-breathe 1.2s ease-in-out infinite alternate}.ds-pill span{margin-left:auto;background:#1D6CF2;border-radius:999px;padding:3px 10px}.ds-adv{font-family:ui-rounded,'SF Pro Rounded',-apple-system,system-ui;background:#fff;border-radius:14px;padding:16px;font-size:20px;font-weight:800;line-height:1.16;color:#0E1016;box-shadow:0 6px 14px rgba(0,0,0,.16),0 1px 2px rgba(0,0,0,.08)}.ds-adv em{font-style:normal;color:#1D6CF2}@keyframes ds-breathe{to{opacity:.45}}@media (prefers-reduced-motion:reduce){.ds-pill i{animation:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Cue Cards",
+    "overview": "**Creative North Star: \"Cue Cards\"**\n\nTacit holds the one line you need where only you can see it. Every screen has a single cue line set heavy and large in SF Pro Rounded on white card stock. Everything around it is quiet: hairlines, small grey meta, native controls. The overlay works the same way during a call: a black pill, a white card, one heavy sentence you can read in a glance before you go back to talking.\n\nThe shell is studio-dark (sidebar, pill, progress rail) and stays dark in both appearances. Content sits on card stock over a cool grey ground that follows the macOS light or dark setting. Density is a Mac utility's, not a dashboard's. Lists are rows, not tiles; settings are grouped cards of hairline-separated rows. It refuses two looks by name: the grey translucent sidebar with one blue accent (the stock Mac meeting app) and the grey-card SaaS dashboard. It also refuses \"too moody to read\". Dark mode is lifted enough that cards separate from the ground and the ground separates from the shell.\n\nIt is still a Mac app. Native segmented pickers, switches, menus, keyboard shortcuts (\u23181 to \u23184, \u2318N, \u2318S, arrow keys in lists) and window chrome stay. The identity lives in type, palette, density and the cue line.",
+    "keyCharacteristics": [
+      "One heavy rounded cue line per screen; the rest stays small and calm.",
+      "A studio-dark shell around card stock on a cool grey ground.",
+      "Marker blue for actions and the key phrase; amber only for live and now.",
+      "Rows and grouped cards; never a stack of floating tiles.",
+      "Native Mac controls and keyboard behaviour kept intact."
+    ],
+    "rules": [
+      {
+        "name": "The One Light Rule",
+        "body": "Amber means live, now, or next. Nothing else is amber, and a screen never shows two amber elements competing side by side.",
+        "section": "colors"
+      },
+      {
+        "name": "The Blue Marks Rule",
+        "body": "Blue is for what you can act on and the one phrase that matters. It is never a decorative background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Shell Stays Dark Rule",
+        "body": "Sidebar, pill and rail are studio-dark in both appearances. The ground and cards follow the system setting.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Cue Rule",
+        "body": "Each screen gets exactly one cue line. If two things want to be heavy and large, one of them is wrong.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Kicker Rule",
+        "body": "No uppercase eyebrow labels above titles. A section is named once, by its title.",
+        "section": "typography"
+      },
+      {
+        "name": "The Card Stock Rule",
+        "body": "Only card stock casts a shadow. The ground and shell are flat, and there is no glass or blur anywhere.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do give every screen exactly one cue line in heavy SF Pro Rounded, with at most one phrase in marker blue.",
+      "Do keep the sidebar, pill and rail studio-dark (#0E1016) in both appearances.",
+      "Do put lists of items in one grouped card with hairline rows.",
+      "Do keep native pickers, switches, menus and keyboard shortcuts, tinted marker blue at the window root.",
+      "Do keep the lightest text at ink-tertiary or darker so meta holds 4.5:1.",
+      "Do scope any pulse or entrance to the element that moves, and give it a Reduce Motion fallback."
+    ],
+    "donts": [
+      "Don't use amber for anything except live, now or next, and never show two amber elements competing.",
+      "Don't stack floating cards for a list; a list is rows on one card or rows on the ground.",
+      "Don't use glass, blur, gradient text, coloured side borders or uppercase kicker labels.",
+      "Don't darken the dark ground toward the shell; cards, ground and shell must stay distinguishable.",
+      "Don't add a second accent colour or a decorative blue background."
+    ]
+  }
+}

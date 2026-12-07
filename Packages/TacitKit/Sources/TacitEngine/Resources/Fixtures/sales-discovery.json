@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "title": "Sample: sales discovery with a dental clinic",
+  "createdAt": "2026-12-06T09:00:00Z",
+  "utterances": [
+    {
+      "speaker": "me",
+      "text": "Hi Sarah, thanks for making time. I've got us down for thirty minutes, does that still work?",
+      "startMs": 1800,
+      "endMs": 8496
+    },
+    {
+      "speaker": "them",
+      "text": "Yes, thirty minutes is fine. I've got a hard stop at the half hour.",
+      "startMs": 9196,
+      "endMs": 14781
+    },
+    {
+      "speaker": "me",
+      "text": "Great. I'd love to hear how you handle new patient enquiries today, then see if automation could help.",
+      "startMs": 15481,
+      "endMs": 22547
+    },
+    {
+      "speaker": "them",
+      "text": "Sure. So right now enquiries come in through the website form, phone, and Instagram messages, and our two receptionists handle all of it by hand.",
+      "startMs": 23247,
+      "endMs": 32906
+    },
+    {
+      "speaker": "them",
+      "text": "Honestly the problem is we miss a lot of them. If someone messages on a Saturday nobody replies until Monday and by then they've booked somewhere else.",
+      "startMs": 33206,
+      "endMs": 43606
+    },
+    {
+      "speaker": "me",
+      "text": "How many enquiries a week would you say slip through like that?",
+      "startMs": 44306,
+      "endMs": 49150
+    },
+    {
+      "speaker": "them",
+      "text": "Maybe fifteen to twenty a week. And a new patient is worth about four hundred pounds to us in the first year.",
+      "startMs": 49850,
+      "endMs": 58398
+    },
+    {
+      "speaker": "them",
+      "text": "We did try one of those chatbot tools last year but it felt robotic and patients complained.",
+      "startMs": 58698,
+      "endMs": 65394
+    },
+    {
+      "speaker": "me",
+      "text": "That's useful to know. What would a good result look like for you?",
+      "startMs": 66094,
+      "endMs": 71308
+    },
+    {
+      "speaker": "them",
+      "text": "Every enquiry answered within five minutes, and booked straight into the calendar if possible.",
+      "startMs": 72008,
+      "endMs": 77593
+    },
+    {
+      "speaker": "them",
+      "text": "To be honest I'd like as much as possible, but we have a pretty strict budget this year. How much does something like this usually cost?",
+      "startMs": 77893,
+      "endMs": 87922
+    },
+    {
+      "speaker": "me",
+      "text": "It depends on the channels and the booking system. What system do you use for appointments?",
+      "startMs": 88622,
+      "endMs": 94947
+    },
+    {
+      "speaker": "them",
+      "text": "We use Dentally for bookings. I'd also need to run it past my business partner before we commit to anything.",
+      "startMs": 95647,
+      "endMs": 103454
+    },
+    {
+      "speaker": "them",
+      "text": "When could you start if we went ahead?",
+      "startMs": 103754,
+      "endMs": 107116
+    }
+  ]
+}

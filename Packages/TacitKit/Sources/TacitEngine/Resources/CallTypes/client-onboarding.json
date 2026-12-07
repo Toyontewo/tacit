@@ -1,0 +1,78 @@
+{
+  "id": "client-onboarding",
+  "name": "Client onboarding",
+  "description": "Kickoff with a client who has signed. Lock down goals, access, people, dates and how we'll work together.",
+  "goal": "Leave with agreed goals, every access item listed with an owner, named stakeholders, a realistic timeline, a communication cadence, and measurable success metrics.",
+  "framework": "Kickoff checklist",
+  "stages": [
+    {
+      "name": "Goals",
+      "cover": "What the client wants to be true when the project is done, in their words.",
+      "done_when": "The top one to three goals are stated."
+    },
+    {
+      "name": "Access & credentials",
+      "cover": "Tools, accounts, APIs and data needed, and who will grant each.",
+      "done_when": "Each access item has an owner on their side."
+    },
+    {
+      "name": "Stakeholders",
+      "cover": "Day-to-day contact, approver, and anyone affected by the change.",
+      "done_when": "The main contact and the approver are named."
+    },
+    {
+      "name": "Timeline",
+      "cover": "Milestones, hard deadlines, and anything that could slow the client side.",
+      "done_when": "A first milestone date is agreed."
+    },
+    {
+      "name": "Communication",
+      "cover": "Channel, check-in cadence, response times, how to escalate.",
+      "done_when": "Channel and cadence are agreed."
+    },
+    {
+      "name": "Success metrics",
+      "cover": "Numbers that will show the project worked, with a baseline.",
+      "done_when": "At least one measurable metric is agreed."
+    }
+  ],
+  "triggers": [
+    {
+      "id": "scope_creep",
+      "label": "Scope creep",
+      "when": "Them adds work beyond what was agreed.",
+      "respond": "Acknowledge it, park it as a phase two or change request, and confirm the current scope.",
+      "cues": ["while you're at it", "also could you", "can you also", "one more thing", "it would be nice if", "quickly add", "small addition", "as well as"]
+    },
+    {
+      "id": "vague_requirement",
+      "label": "Vague requirement",
+      "when": "Them describes a goal or requirement that can't be built or measured as stated.",
+      "respond": "Ask one clarifying question that makes it concrete (example, number, or who uses it).",
+      "cues": ["smoother", "better", "more efficient", "streamline", "something like", "kind of", "user friendly", "modern", "automate everything"]
+    },
+    {
+      "id": "missing_info",
+      "label": "Missing info",
+      "when": "A checklist item (access, owner, date, metric) is mentioned but not pinned down.",
+      "respond": "Ask who owns it and by when.",
+      "cues": ["i'll find out", "not sure who", "i think", "probably", "someone on the team", "we'll figure it out"]
+    },
+    {
+      "id": "unrealistic_deadline",
+      "label": "Unrealistic deadline",
+      "when": "Them wants a date that doesn't fit the scope or their own dependencies.",
+      "respond": "Name the dependency, offer a smaller first milestone that hits their date.",
+      "cues": ["by next week", "by friday", "asap", "urgent", "end of the week", "tomorrow", "right away", "yesterday"]
+    },
+    {
+      "id": "unasked_question",
+      "label": "Missed step",
+      "when": "The kickoff is wrapping up while a stage is still uncovered.",
+      "respond": "Suggest the question for the missing stage.",
+      "cues": ["anything else", "i think that's it", "that covers it", "wrap up"]
+    }
+  ],
+  "knowledge_sources": ["onboarding", "services", "process"],
+  "post_call": ["summary", "onboarding_checklist", "action_items", "follow_up_email"]
+}

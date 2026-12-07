@@ -1,0 +1,56 @@
+name: Tacit
+options:
+  bundleIdPrefix: xyz.toyontewo
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+
+packages:
+  TacitKit:
+    path: Packages/TacitKit
+  KeyboardShortcuts:
+    url: https://github.com/sindresorhus/KeyboardShortcuts
+    from: 3.1.0
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    # Set DEVELOPMENT_TEAM in a local xcconfig or here once you add a free Apple ID
+    # in Xcode > Settings > Accounts. Until then the app is signed ad-hoc.
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "-"
+    ENABLE_HARDENED_RUNTIME: YES
+
+targets:
+  Tacit:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+    dependencies:
+      - package: TacitKit
+        product: TacitKit
+      - package: KeyboardShortcuts
+    info:
+      path: App/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Tacit
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        LSApplicationCategoryType: public.app-category.productivity
+        LSUIElement: true
+        NSMicrophoneUsageDescription: Tacit listens to your side of the call to transcribe it and give you live advice. Audio is never saved.
+        NSAudioCaptureUsageDescription: Tacit captures the meeting app's audio (the other side of the call) to transcribe it. Audio is never saved.
+        NSSpeechRecognitionUsageDescription: Tacit turns your dictated pre-call brief into text on this Mac. Nothing is uploaded.
+    entitlements:
+      path: App/Resources/Tacit.entitlements
+      properties:
+        com.apple.security.device.audio-input: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: xyz.toyontewo.Tacit
+        PRODUCT_NAME: Tacit
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO

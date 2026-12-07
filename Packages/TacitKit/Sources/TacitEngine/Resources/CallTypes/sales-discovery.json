@@ -1,0 +1,85 @@
+{
+  "id": "sales-discovery",
+  "name": "Sales / discovery",
+  "description": "First or second call with a prospect for AI automation work. Understand their business, find a costly problem, qualify, and agree a next step.",
+  "goal": "Leave with a clear, costly problem, a rough budget, the decision process, and a booked next step (proposal review or scoping call).",
+  "framework": "Consultative discovery with BANT checks (budget, authority, need, timeline)",
+  "stages": [
+    {
+      "name": "Rapport",
+      "cover": "Warm open, confirm the agenda and how long they have.",
+      "done_when": "Agenda and time are agreed."
+    },
+    {
+      "name": "Current situation",
+      "cover": "How the work gets done today: team, tools, volume, manual steps.",
+      "done_when": "Me can describe their current process and tools in a sentence."
+    },
+    {
+      "name": "Pain",
+      "cover": "The specific problem, how often it happens, and what it costs in time, money or missed revenue.",
+      "done_when": "A concrete problem with a cost or consequence has been stated by Them."
+    },
+    {
+      "name": "Budget",
+      "cover": "Whether money is set aside and a rough range.",
+      "done_when": "Them gave a budget range or said how budget gets decided."
+    },
+    {
+      "name": "Decision process",
+      "cover": "Who else decides, how they decide, and by when.",
+      "done_when": "The decision makers and timeline are known."
+    },
+    {
+      "name": "Next step",
+      "cover": "A dated next action both sides agree on.",
+      "done_when": "A specific next meeting or deliverable with a date is agreed."
+    }
+  ],
+  "triggers": [
+    {
+      "id": "objection",
+      "label": "Objection",
+      "when": "Them pushes back on value, timing, risk or fit.",
+      "respond": "Acknowledge, then ask a question that uncovers the real concern. Don't argue or discount.",
+      "cues": ["not sure", "too expensive", "not a priority", "not right now", "we tried", "concerned", "worried", "seems like a lot", "hesitant"]
+    },
+    {
+      "id": "budget_question",
+      "label": "Budget question",
+      "when": "Them asks what it costs or mentions budget limits.",
+      "respond": "Give a range only if it's in the notes; otherwise anchor on value and ask about their range.",
+      "cues": ["how much", "cost", "price", "pricing", "budget", "expensive", "afford", "ballpark"]
+    },
+    {
+      "id": "competitor",
+      "label": "Competitor mention",
+      "when": "Them mentions another vendor, tool, agency or doing it in-house.",
+      "respond": "Ask what they liked and what's missing. Differentiate on outcomes, never badmouth.",
+      "cues": ["zapier", "make.com", "another agency", "freelancer", "in-house", "in house", "upwork", "chatgpt", "already using", "other vendor", "competitor"]
+    },
+    {
+      "id": "buying_signal",
+      "label": "Buying signal",
+      "when": "Them asks about start dates, onboarding, contracts or next steps.",
+      "respond": "Confirm the interest and move to a concrete next step with a date.",
+      "cues": ["when can you start", "how soon", "next steps", "contract", "sign", "get started", "onboarding", "how long would it take", "timeline"]
+    },
+    {
+      "id": "check_with_boss",
+      "label": "Objection: Need to check with my boss",
+      "when": "Them says someone else has to approve.",
+      "respond": "Find out what that person cares about and offer to join or prepare a one-page summary.",
+      "cues": ["check with my", "run it by", "run it past", "my boss", "my manager", "my partner", "the board", "need approval", "get sign off", "not my call"]
+    },
+    {
+      "id": "missed_qualification",
+      "label": "Missed step",
+      "when": "The call is moving on while an earlier stage (pain, budget, decision process) is still uncovered.",
+      "respond": "Suggest a natural question that covers the missing stage.",
+      "cues": []
+    }
+  ],
+  "knowledge_sources": ["pricing", "case-studies", "objections", "services"],
+  "post_call": ["summary", "follow_up_email", "action_items"]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "technical-dev-call",
+  "name": "Technical / dev call",
+  "description": "Technical conversation with a client about an automation, integration or app. Understand the setup and problem, agree an approach and its risks.",
+  "goal": "Leave with a clear problem statement, known constraints (stack, budget, data), an agreed approach, the main risks, and next steps for a short spec.",
+  "framework": "Requirements discovery",
+  "stages": [
+    {
+      "name": "Current setup",
+      "cover": "Systems, tools and data flows in use today.",
+      "done_when": "The main systems and how data moves between them are known."
+    },
+    {
+      "name": "Problem",
+      "cover": "What breaks or takes too long, with an example.",
+      "done_when": "A concrete example of the problem has been described."
+    },
+    {
+      "name": "Constraints",
+      "cover": "Stack, hosting, budget, data sensitivity, compliance, who maintains it.",
+      "done_when": "Stack and at least one hard constraint are known."
+    },
+    {
+      "name": "Proposed approach",
+      "cover": "The solution in plain language and why it fits.",
+      "done_when": "Them agreed or reacted to a proposed approach."
+    },
+    {
+      "name": "Risks",
+      "cover": "What could go wrong: API limits, data quality, edge cases, ownership.",
+      "done_when": "At least one risk is named with a mitigation."
+    },
+    {
+      "name": "Next steps",
+      "cover": "Spec, access, estimate, dates.",
+      "done_when": "A dated next action is agreed."
+    }
+  ],
+  "triggers": [
+    {
+      "id": "requirement",
+      "label": "Requirement",
+      "when": "Them describes something the solution must do.",
+      "respond": "Suggest one clarifying question about inputs, volume, edge cases or who uses it.",
+      "cues": ["we need", "it needs to", "it should", "has to", "must be able", "we want it to", "the requirement"]
+    },
+    {
+      "id": "technical_question",
+      "label": "Technical question",
+      "when": "Them asks how something works or whether something is possible.",
+      "respond": "Give a concise, correct answer in plain language Me can repeat. If unsure, say what to check.",
+      "cues": ["is it possible", "can it", "does it", "how would", "how does", "will it work", "api", "webhook", "integrate", "integration"]
+    },
+    {
+      "id": "tool_mention",
+      "label": "Tool mention",
+      "when": "Them names a tool, platform or integration.",
+      "respond": "Surface what matters about that tool for this project (API limits, auth, cost, gotchas).",
+      "cues": ["hubspot", "salesforce", "airtable", "notion", "google sheets", "shopify", "stripe", "slack", "zapier", "make.com", "n8n", "quickbooks", "xero", "pipedrive", "gohighlevel", "openai", "wordpress"]
+    },
+    {
+      "id": "scope_estimate",
+      "label": "Scope / estimate question",
+      "when": "Them asks how long it will take or what it will cost.",
+      "respond": "Don't commit on the spot; give the factors and offer a written estimate after a short spec.",
+      "cues": ["how long", "how much", "estimate", "quote", "cost", "timeline", "ballpark", "hours"]
+    }
+  ],
+  "knowledge_sources": ["technical-notes", "integrations", "services"],
+  "post_call": ["summary", "technical_spec", "follow_up_email", "action_items"]
+}

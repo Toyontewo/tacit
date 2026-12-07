@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "title": "Sample: technical call about a HubSpot integration",
+  "createdAt": "2026-12-06T09:00:00Z",
+  "utterances": [
+    {
+      "speaker": "me",
+      "text": "Thanks for jumping on. Can you walk me through how leads flow through your systems today?",
+      "startMs": 1800,
+      "endMs": 8125
+    },
+    {
+      "speaker": "them",
+      "text": "Sure. Leads come from Facebook ads into a Google Sheet through a Zapier zap, and then someone copies them into HubSpot by hand every morning.",
+      "startMs": 8825,
+      "endMs": 18484
+    },
+    {
+      "speaker": "them",
+      "text": "The problem is duplicates. Last month we had around three hundred duplicate contacts and sales reps were calling the same person twice.",
+      "startMs": 18784,
+      "endMs": 27332
+    },
+    {
+      "speaker": "them",
+      "text": "We need it to dedupe on email and phone, and it should assign the lead to the right rep based on the region.",
+      "startMs": 27632,
+      "endMs": 36550
+    },
+    {
+      "speaker": "them",
+      "text": "Is it possible to do this without paying for a bigger HubSpot plan? We're on Starter right now.",
+      "startMs": 36850,
+      "endMs": 43916
+    },
+    {
+      "speaker": "me",
+      "text": "Good question, let me think about the options there.",
+      "startMs": 44616,
+      "endMs": 48349
+    },
+    {
+      "speaker": "them",
+      "text": "We also handle some health related data in the forms, so it has to stay in the EU.",
+      "startMs": 49049,
+      "endMs": 56115
+    },
+    {
+      "speaker": "them",
+      "text": "How long would something like this take, roughly? And what would it cost?",
+      "startMs": 56415,
+      "endMs": 61629
+    }
+  ]
+}
