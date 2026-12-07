@@ -16,10 +16,10 @@ settings:
   base:
     SWIFT_VERSION: "6.0"
     MACOSX_DEPLOYMENT_TARGET: "26.0"
-    # Set DEVELOPMENT_TEAM in a local xcconfig or here once you add a free Apple ID
-    # in Xcode > Settings > Accounts. Until then the app is signed ad-hoc.
+    # Personal team (free Apple ID). A stable signature lets Keychain "Always Allow" survive rebuilds.
     CODE_SIGN_STYLE: Automatic
-    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: BY3665VHS6
+    CODE_SIGN_IDENTITY: "Apple Development"
     ENABLE_HARDENED_RUNTIME: YES
 
 targets:
